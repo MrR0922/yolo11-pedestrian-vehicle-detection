@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ultralytics/YOLO outputs
+runs/
+
+# Local datasets (large)
+train/
+valid/
+test/
+
+# Model weights / checkpoints
+*.pt
+*.onnx
+*.engine
+
+# Reports / exports
+*.zip
+*.pdf
+
